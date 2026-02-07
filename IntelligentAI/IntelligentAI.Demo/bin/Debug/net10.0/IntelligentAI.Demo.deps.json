@@ -1,0 +1,107 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "IntelligentAI.Demo/1.0.0": {
+        "dependencies": {
+          "IntelligentAI.Concept": "1.0.0",
+          "IntelligentAI.Core": "1.0.0",
+          "IntelligentAI.Emotion": "1.0.0",
+          "IntelligentAI.Memory": "1.0.0",
+          "IntelligentAI.Perception": "1.0.0"
+        },
+        "runtime": {
+          "IntelligentAI.Demo.dll": {}
+        }
+      },
+      "IntelligentAI.Concept/1.0.0": {
+        "dependencies": {
+          "IntelligentAI.Core": "1.0.0"
+        },
+        "runtime": {
+          "IntelligentAI.Concept.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "IntelligentAI.Core/1.0.0": {
+        "runtime": {
+          "IntelligentAI.Core.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "IntelligentAI.Emotion/1.0.0": {
+        "dependencies": {
+          "IntelligentAI.Core": "1.0.0"
+        },
+        "runtime": {
+          "IntelligentAI.Emotion.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "IntelligentAI.Memory/1.0.0": {
+        "dependencies": {
+          "IntelligentAI.Core": "1.0.0"
+        },
+        "runtime": {
+          "IntelligentAI.Memory.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "IntelligentAI.Perception/1.0.0": {
+        "dependencies": {
+          "IntelligentAI.Core": "1.0.0"
+        },
+        "runtime": {
+          "IntelligentAI.Perception.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "IntelligentAI.Demo/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "IntelligentAI.Concept/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "IntelligentAI.Core/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "IntelligentAI.Emotion/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "IntelligentAI.Memory/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "IntelligentAI.Perception/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

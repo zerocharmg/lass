@@ -1,0 +1,8 @@
+<Solution>
+  <Project Path="IntelligentAI.Concept/IntelligentAI.Concept.csproj" />
+  <Project Path="IntelligentAI.Core/IntelligentAI.Core.csproj" />
+  <Project Path="IntelligentAI.Demo/IntelligentAI.Demo.csproj" />
+  <Project Path="IntelligentAI.Emotion/IntelligentAI.Emotion.csproj" />
+  <Project Path="IntelligentAI.Memory/IntelligentAI.Memory.csproj" />
+  <Project Path="IntelligentAI.Perception/IntelligentAI.Perception.csproj" />
+</Solution>

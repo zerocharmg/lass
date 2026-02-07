@@ -1,0 +1,16 @@
+/workspace/IntelligentAI/IntelligentAI.Concept/bin/Debug/net10.0/IntelligentAI.Concept.deps.json
+/workspace/IntelligentAI/IntelligentAI.Concept/bin/Debug/net10.0/IntelligentAI.Concept.dll
+/workspace/IntelligentAI/IntelligentAI.Concept/bin/Debug/net10.0/IntelligentAI.Concept.pdb
+/workspace/IntelligentAI/IntelligentAI.Concept/bin/Debug/net10.0/IntelligentAI.Core.dll
+/workspace/IntelligentAI/IntelligentAI.Concept/bin/Debug/net10.0/IntelligentAI.Core.pdb
+/workspace/IntelligentAI/IntelligentAI.Concept/obj/Debug/net10.0/IntelligentAI.Concept.csproj.AssemblyReference.cache
+/workspace/IntelligentAI/IntelligentAI.Concept/obj/Debug/net10.0/IntelligentAI.Concept.GeneratedMSBuildEditorConfig.editorconfig
+/workspace/IntelligentAI/IntelligentAI.Concept/obj/Debug/net10.0/IntelligentAI.Concept.AssemblyInfoInputs.cache
+/workspace/IntelligentAI/IntelligentAI.Concept/obj/Debug/net10.0/IntelligentAI.Concept.AssemblyInfo.cs
+/workspace/IntelligentAI/IntelligentAI.Concept/obj/Debug/net10.0/IntelligentAI.Concept.csproj.CoreCompileInputs.cache
+/workspace/IntelligentAI/IntelligentAI.Concept/obj/Debug/net10.0/IntelligentAI.Concept.sourcelink.json
+/workspace/IntelligentAI/IntelligentAI.Concept/obj/Debug/net10.0/Intellig.11A55BCE.Up2Date
+/workspace/IntelligentAI/IntelligentAI.Concept/obj/Debug/net10.0/IntelligentAI.Concept.dll
+/workspace/IntelligentAI/IntelligentAI.Concept/obj/Debug/net10.0/refint/IntelligentAI.Concept.dll
+/workspace/IntelligentAI/IntelligentAI.Concept/obj/Debug/net10.0/IntelligentAI.Concept.pdb
+/workspace/IntelligentAI/IntelligentAI.Concept/obj/Debug/net10.0/ref/IntelligentAI.Concept.dll

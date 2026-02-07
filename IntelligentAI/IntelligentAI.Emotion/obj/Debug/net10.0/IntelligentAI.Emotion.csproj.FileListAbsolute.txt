@@ -1,0 +1,16 @@
+/workspace/IntelligentAI/IntelligentAI.Emotion/bin/Debug/net10.0/IntelligentAI.Emotion.deps.json
+/workspace/IntelligentAI/IntelligentAI.Emotion/bin/Debug/net10.0/IntelligentAI.Emotion.dll
+/workspace/IntelligentAI/IntelligentAI.Emotion/bin/Debug/net10.0/IntelligentAI.Emotion.pdb
+/workspace/IntelligentAI/IntelligentAI.Emotion/bin/Debug/net10.0/IntelligentAI.Core.dll
+/workspace/IntelligentAI/IntelligentAI.Emotion/bin/Debug/net10.0/IntelligentAI.Core.pdb
+/workspace/IntelligentAI/IntelligentAI.Emotion/obj/Debug/net10.0/IntelligentAI.Emotion.csproj.AssemblyReference.cache
+/workspace/IntelligentAI/IntelligentAI.Emotion/obj/Debug/net10.0/IntelligentAI.Emotion.GeneratedMSBuildEditorConfig.editorconfig
+/workspace/IntelligentAI/IntelligentAI.Emotion/obj/Debug/net10.0/IntelligentAI.Emotion.AssemblyInfoInputs.cache
+/workspace/IntelligentAI/IntelligentAI.Emotion/obj/Debug/net10.0/IntelligentAI.Emotion.AssemblyInfo.cs
+/workspace/IntelligentAI/IntelligentAI.Emotion/obj/Debug/net10.0/IntelligentAI.Emotion.csproj.CoreCompileInputs.cache
+/workspace/IntelligentAI/IntelligentAI.Emotion/obj/Debug/net10.0/IntelligentAI.Emotion.sourcelink.json
+/workspace/IntelligentAI/IntelligentAI.Emotion/obj/Debug/net10.0/Intellig.0D369A9C.Up2Date
+/workspace/IntelligentAI/IntelligentAI.Emotion/obj/Debug/net10.0/IntelligentAI.Emotion.dll
+/workspace/IntelligentAI/IntelligentAI.Emotion/obj/Debug/net10.0/refint/IntelligentAI.Emotion.dll
+/workspace/IntelligentAI/IntelligentAI.Emotion/obj/Debug/net10.0/IntelligentAI.Emotion.pdb
+/workspace/IntelligentAI/IntelligentAI.Emotion/obj/Debug/net10.0/ref/IntelligentAI.Emotion.dll

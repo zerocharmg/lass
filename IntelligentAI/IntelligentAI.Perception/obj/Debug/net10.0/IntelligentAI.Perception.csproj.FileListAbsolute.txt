@@ -1,0 +1,16 @@
+/workspace/IntelligentAI/IntelligentAI.Perception/bin/Debug/net10.0/IntelligentAI.Perception.deps.json
+/workspace/IntelligentAI/IntelligentAI.Perception/bin/Debug/net10.0/IntelligentAI.Perception.dll
+/workspace/IntelligentAI/IntelligentAI.Perception/bin/Debug/net10.0/IntelligentAI.Perception.pdb
+/workspace/IntelligentAI/IntelligentAI.Perception/bin/Debug/net10.0/IntelligentAI.Core.dll
+/workspace/IntelligentAI/IntelligentAI.Perception/bin/Debug/net10.0/IntelligentAI.Core.pdb
+/workspace/IntelligentAI/IntelligentAI.Perception/obj/Debug/net10.0/IntelligentAI.Perception.csproj.AssemblyReference.cache
+/workspace/IntelligentAI/IntelligentAI.Perception/obj/Debug/net10.0/IntelligentAI.Perception.GeneratedMSBuildEditorConfig.editorconfig
+/workspace/IntelligentAI/IntelligentAI.Perception/obj/Debug/net10.0/IntelligentAI.Perception.AssemblyInfoInputs.cache
+/workspace/IntelligentAI/IntelligentAI.Perception/obj/Debug/net10.0/IntelligentAI.Perception.AssemblyInfo.cs
+/workspace/IntelligentAI/IntelligentAI.Perception/obj/Debug/net10.0/IntelligentAI.Perception.csproj.CoreCompileInputs.cache
+/workspace/IntelligentAI/IntelligentAI.Perception/obj/Debug/net10.0/IntelligentAI.Perception.sourcelink.json
+/workspace/IntelligentAI/IntelligentAI.Perception/obj/Debug/net10.0/Intellig.16B39CE6.Up2Date
+/workspace/IntelligentAI/IntelligentAI.Perception/obj/Debug/net10.0/IntelligentAI.Perception.dll
+/workspace/IntelligentAI/IntelligentAI.Perception/obj/Debug/net10.0/refint/IntelligentAI.Perception.dll
+/workspace/IntelligentAI/IntelligentAI.Perception/obj/Debug/net10.0/IntelligentAI.Perception.pdb
+/workspace/IntelligentAI/IntelligentAI.Perception/obj/Debug/net10.0/ref/IntelligentAI.Perception.dll

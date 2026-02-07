@@ -1,0 +1,18 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <ItemGroup>
+    <ProjectReference Include="..\IntelligentAI.Core\IntelligentAI.Core.csproj" />
+    <ProjectReference Include="..\IntelligentAI.Perception\IntelligentAI.Perception.csproj" />
+    <ProjectReference Include="..\IntelligentAI.Concept\IntelligentAI.Concept.csproj" />
+    <ProjectReference Include="..\IntelligentAI.Memory\IntelligentAI.Memory.csproj" />
+    <ProjectReference Include="..\IntelligentAI.Emotion\IntelligentAI.Emotion.csproj" />
+  </ItemGroup>
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+</Project>

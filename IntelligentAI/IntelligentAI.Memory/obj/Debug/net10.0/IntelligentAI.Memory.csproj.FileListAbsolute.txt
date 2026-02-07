@@ -1,0 +1,16 @@
+/workspace/IntelligentAI/IntelligentAI.Memory/bin/Debug/net10.0/IntelligentAI.Memory.deps.json
+/workspace/IntelligentAI/IntelligentAI.Memory/bin/Debug/net10.0/IntelligentAI.Memory.dll
+/workspace/IntelligentAI/IntelligentAI.Memory/bin/Debug/net10.0/IntelligentAI.Memory.pdb
+/workspace/IntelligentAI/IntelligentAI.Memory/bin/Debug/net10.0/IntelligentAI.Core.dll
+/workspace/IntelligentAI/IntelligentAI.Memory/bin/Debug/net10.0/IntelligentAI.Core.pdb
+/workspace/IntelligentAI/IntelligentAI.Memory/obj/Debug/net10.0/IntelligentAI.Memory.csproj.AssemblyReference.cache
+/workspace/IntelligentAI/IntelligentAI.Memory/obj/Debug/net10.0/IntelligentAI.Memory.GeneratedMSBuildEditorConfig.editorconfig
+/workspace/IntelligentAI/IntelligentAI.Memory/obj/Debug/net10.0/IntelligentAI.Memory.AssemblyInfoInputs.cache
+/workspace/IntelligentAI/IntelligentAI.Memory/obj/Debug/net10.0/IntelligentAI.Memory.AssemblyInfo.cs
+/workspace/IntelligentAI/IntelligentAI.Memory/obj/Debug/net10.0/IntelligentAI.Memory.csproj.CoreCompileInputs.cache
+/workspace/IntelligentAI/IntelligentAI.Memory/obj/Debug/net10.0/IntelligentAI.Memory.sourcelink.json
+/workspace/IntelligentAI/IntelligentAI.Memory/obj/Debug/net10.0/Intellig.700FE5BA.Up2Date
+/workspace/IntelligentAI/IntelligentAI.Memory/obj/Debug/net10.0/IntelligentAI.Memory.dll
+/workspace/IntelligentAI/IntelligentAI.Memory/obj/Debug/net10.0/refint/IntelligentAI.Memory.dll
+/workspace/IntelligentAI/IntelligentAI.Memory/obj/Debug/net10.0/IntelligentAI.Memory.pdb
+/workspace/IntelligentAI/IntelligentAI.Memory/obj/Debug/net10.0/ref/IntelligentAI.Memory.dll

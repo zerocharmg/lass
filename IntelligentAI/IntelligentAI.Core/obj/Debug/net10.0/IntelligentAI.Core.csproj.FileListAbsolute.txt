@@ -1,0 +1,12 @@
+/workspace/IntelligentAI/IntelligentAI.Core/obj/Debug/net10.0/IntelligentAI.Core.GeneratedMSBuildEditorConfig.editorconfig
+/workspace/IntelligentAI/IntelligentAI.Core/obj/Debug/net10.0/IntelligentAI.Core.AssemblyInfoInputs.cache
+/workspace/IntelligentAI/IntelligentAI.Core/obj/Debug/net10.0/IntelligentAI.Core.AssemblyInfo.cs
+/workspace/IntelligentAI/IntelligentAI.Core/obj/Debug/net10.0/IntelligentAI.Core.csproj.CoreCompileInputs.cache
+/workspace/IntelligentAI/IntelligentAI.Core/obj/Debug/net10.0/IntelligentAI.Core.sourcelink.json
+/workspace/IntelligentAI/IntelligentAI.Core/bin/Debug/net10.0/IntelligentAI.Core.deps.json
+/workspace/IntelligentAI/IntelligentAI.Core/bin/Debug/net10.0/IntelligentAI.Core.dll
+/workspace/IntelligentAI/IntelligentAI.Core/bin/Debug/net10.0/IntelligentAI.Core.pdb
+/workspace/IntelligentAI/IntelligentAI.Core/obj/Debug/net10.0/IntelligentAI.Core.dll
+/workspace/IntelligentAI/IntelligentAI.Core/obj/Debug/net10.0/refint/IntelligentAI.Core.dll
+/workspace/IntelligentAI/IntelligentAI.Core/obj/Debug/net10.0/IntelligentAI.Core.pdb
+/workspace/IntelligentAI/IntelligentAI.Core/obj/Debug/net10.0/ref/IntelligentAI.Core.dll
