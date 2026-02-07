@@ -192,8 +192,8 @@ public class ConceptLearningSystem : IConceptLearningSystem
         for (int i = 0; i < _featureVectorSize; i++)
         {
             mergedConcept.FeatureVector[i] = 
-                concept1.FeatureVector[i] * weight1 + 
-                concept2.FeatureVector[i] * weight2;
+                (concept1.FeatureVector[i] * weight1) + 
+                (concept2.FeatureVector[i] * weight2);
         }
         
         // 合并实例

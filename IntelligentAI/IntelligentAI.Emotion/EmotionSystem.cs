@@ -97,17 +97,17 @@ public class EmotionSystem : IEmotionSystem
         // 神经质影响负面情绪的强度
         if (stimulus.Valence < 0)
         {
-            adjusted.Intensity *= (1.0 + _personality.Neuroticism * 0.5);
+            adjusted.Intensity *= (1.0 + (_personality.Neuroticism * 0.5));
         }
         
         // 外向性影响唤醒度
-        adjusted.Arousal *= (0.5 + _personality.Extraversion * 0.5);
+        adjusted.Arousal *= (0.5 + (_personality.Extraversion * 0.5));
         
         // 开放性影响新体验的情绪反应
         if (stimulus.Type == StimulusType.NewConceptLearned)
         {
             adjusted.Valence += _personality.Openness * 0.2;
-            adjusted.Intensity *= (1.0 + _personality.Openness * 0.3);
+            adjusted.Intensity *= (1.0 + (_personality.Openness * 0.3));
         }
         
         return adjusted;
@@ -238,7 +238,7 @@ public class EmotionSystem : IEmotionSystem
     /// </summary>
     private double Lerp(double a, double b, double t)
     {
-        return a + (b - a) * t;
+        return a + ((b - a) * t);
     }
     
     /// <summary>
@@ -319,7 +319,7 @@ public class EmotionSystem : IEmotionSystem
             sumX2 += i * i;
         }
         
-        double slope = (n * sumXY - sumX * sumY) / (n * sumX2 - sumX * sumX);
+        double slope = ((n * sumXY) - (sumX * sumY)) / ((n * sumX2) - (sumX * sumX));
         return slope;
     }
     

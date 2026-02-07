@@ -108,7 +108,7 @@ public class VisualInput : ISensoryInput
                 }
                 
                 double variance = count > 0 ? varianceSum / count : 0;
-                features[c * 2 + 1] = Math.Sqrt(variance) / 255.0; // 标准差，归一化
+                features[(c * 2) + 1] = Math.Sqrt(variance) / 255.0; // 标准差，归一化
             }
         }
         catch (Exception)
@@ -142,13 +142,13 @@ public class VisualInput : ISensoryInput
             {
                 for (int x = 0; x < Width - 1; x++)
                 {
-                    int idx = (y * Width + x) * Channels;
-                    if (idx + Channels + Width * Channels < RawData.Length)
+                    int idx = ((y * Width) + x) * Channels;
+                    if (idx + Channels + (Width * Channels) < RawData.Length)
                     {
                         // 转换为灰度
                         double gray = GetGrayscale(idx);
                         double grayRight = GetGrayscale(idx + Channels);
-                        double grayDown = GetGrayscale(idx + Width * Channels);
+                        double grayDown = GetGrayscale(idx + (Width * Channels));
                         
                         horizontalGradients.Add(Math.Abs(grayRight - gray));
                         verticalGradients.Add(Math.Abs(grayDown - gray));
@@ -198,13 +198,13 @@ public class VisualInput : ISensoryInput
             {
                 for (int x = 1; x < Width - 1; x++)
                 {
-                    int idx = (y * Width + x) * Channels;
-                    if (idx + Channels + Width * Channels < RawData.Length)
+                    int idx = ((y * Width) + x) * Channels;
+                    if (idx + Channels + (Width * Channels) < RawData.Length)
                     {
                         double gx = GetGrayscale(idx + Channels) - GetGrayscale(idx - Channels);
-                        double gy = GetGrayscale(idx + Width * Channels) - GetGrayscale(idx - Width * Channels);
+                        double gy = GetGrayscale(idx + (Width * Channels)) - GetGrayscale(idx - (Width * Channels));
                         
-                        double magnitude = Math.Sqrt(gx * gx + gy * gy);
+                        double magnitude = Math.Sqrt((gx * gx) + (gy * gy));
                         
                         if (magnitude > 30) // 边缘阈值
                         {
@@ -243,9 +243,9 @@ public class VisualInput : ISensoryInput
         }
         
         // RGB转灰度：0.299*R + 0.587*G + 0.114*B
-        return 0.299 * RawData[startIdx] + 
-               0.587 * RawData[startIdx + 1] + 
-               0.114 * RawData[startIdx + 2];
+        return (0.299 * RawData[startIdx]) + 
+               (0.587 * RawData[startIdx + 1]) + 
+               (0.114 * RawData[startIdx + 2]);
     }
     
     /// <summary>

@@ -189,7 +189,7 @@ public class MemorySystem : IMemorySystem
         // 考虑记忆的重要性和新鲜度
         var freshnessScore = CalculateFreshnessScore(memory);
         
-        return baseScore * 0.7 + memory.Importance * 0.2 + freshnessScore * 0.1;
+        return (baseScore * 0.7) + (memory.Importance * 0.2) + (freshnessScore * 0.1);
     }
     
     /// <summary>
@@ -201,7 +201,7 @@ public class MemorySystem : IMemorySystem
         var hoursSinceAccess = timeSinceAccess.TotalHours;
         
         // 24小时内的记忆得分较高
-        return Math.Max(0, 1.0 - hoursSinceAccess / 24.0);
+        return Math.Max(0, 1.0 - (hoursSinceAccess / 24.0));
     }
     
     /// <summary>
@@ -369,7 +369,7 @@ public class MemorySystem : IMemorySystem
         
         // 识别重要记忆
         var importantMemories = memories.Where(m => m.Importance > 0.7).ToList();
-        if (importantMemories.Any())
+        if (importantMemories.Count != 0)
         {
             insights.Add($"高重要性记忆: {importantMemories.Count}个");
         }
@@ -413,7 +413,7 @@ public class MemorySystem : IMemorySystem
             ShortTermCount = _shortTermMemory.Count,
             WorkingMemoryCount = _workingMemory.Count,
             LongTermCount = _longTermMemory.Count,
-            AverageImportance = _allMemories.Values.Any() ? _allMemories.Values.Average(m => m.Importance) : 0,
+            AverageImportance = _allMemories.Values.Count != 0 ? _allMemories.Values.Average(m => m.Importance) : 0,
             MostAccessedMemory = _allMemories.Values.OrderByDescending(m => m.AccessCount).FirstOrDefault()
         };
     }

@@ -70,7 +70,7 @@ public class Concept : IConcept
         double weight = 1.0 / (InstanceCount + 1);
         for (int i = 0; i < Math.Min(FeatureVector.Length, featureVector.Length); i++)
         {
-            FeatureVector[i] = FeatureVector[i] * (1 - weight) + featureVector[i] * weight;
+            FeatureVector[i] = (FeatureVector[i] * (1 - weight)) + (featureVector[i] * weight);
         }
         
         // 添加实例

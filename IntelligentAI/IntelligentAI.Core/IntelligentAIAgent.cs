@@ -76,7 +76,7 @@ public class IntelligentAIAgent
                 var stimulus = new EmotionalStimulus
                 {
                     Type = StimulusType.ConceptRecognized,
-                    Valence = 0.5 + recognition.Confidence * 0.3,
+                    Valence = 0.5 + (recognition.Confidence * 0.3),
                     Arousal = 0.4,
                     Intensity = 0.6,
                     Timestamp = DateTime.UtcNow
